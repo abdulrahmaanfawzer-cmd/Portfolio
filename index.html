@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abdul Rahmaan Fawzer — Software Engineer</title>
+<meta name="description" content="Computer Science undergraduate in Sri Lanka. I build software that respects your attention — most recently Carrel, a distraction-free study platform.">
+<meta name="author" content="Abdul Rahmaan Fawzer">
+<meta name="theme-color" content="#0A0A0B">
+
+<!-- Open Graph: what shows when the link is pasted into LinkedIn,
+     WhatsApp or Slack. Without these you get a bare grey box, which
+     is the difference between a link people click and one they skip. -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Abdul Rahmaan Fawzer — Software Engineer">
+<meta property="og:description" content="Computer Science undergraduate in Sri Lanka. I build software that respects your attention.">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%230A0A0B'/%3E%3Ctext x='50' y='68' font-family='Georgia,serif' font-size='54' font-weight='700' fill='%23D9A441' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+</head>
+
+<body>
+
+<!-- Skip link: the first thing a keyboard or screen-reader user
+     meets. Hidden until focused. -->
+<a class="skip" href="#work">Skip to work</a>
+
+<!-- The slow-moving colour wash and the film grain. Both are
+     decorative, both are pure CSS, and both are switched off
+     under prefers-reduced-motion. -->
+<div class="aurora" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+<!-- A soft light that follows the pointer. Does nothing on touch. -->
+<div class="spot" id="spot" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <a class="nav-mark" href="#top">
+    <span class="nav-initials">AF</span>
+    <span class="nav-name">Abdul Rahmaan Fawzer</span>
+  </a>
+  <nav class="nav-links" aria-label="Sections">
+    <a href="#work">Work</a>
+    <a href="#about">About</a>
+    <a href="#stack">Stack</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a class="nav-cta" href="#contact">Get in touch</a>
+</header>
+
+<main id="top">
+
+  <!-- ============================================================
+       HERO
+       ============================================================ -->
+  <section class="hero">
+    <p class="hero-eyebrow reveal">
+      <span class="pulse" aria-hidden="true"></span>
+      Colombo, Sri Lanka — open to internships
+    </p>
+
+    <h1 class="hero-title reveal">
+      I build software that
+      <em>respects your attention.</em>
+    </h1>
+
+    <p class="hero-lede reveal">
+      Computer Science undergraduate. I ship whole products on my own —
+      design, front end, database, auth, deployment — and I care most
+      about the parts people actually feel: how fast it loads, whether
+      it loses your work, and whether it earns the time you give it.
+    </p>
+
+    <div class="hero-actions reveal">
+      <a class="btn btn-primary" href="#work">
+        See the work
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg>
+      </a>
+      <a class="btn" href="https://github.com/abdulrahmaanfawzer-cmd" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.9a3.4 3.4 0 0 0-1-2.6c3-.3 6.2-1.5 6.2-6.7A5.2 5.2 0 0 0 19.9 5a4.9 4.9 0 0 0-.1-3.6s-1.1-.3-3.7 1.4a12.6 12.6 0 0 0-6.6 0C6.9 1.1 5.8 1.4 5.8 1.4A4.9 4.9 0 0 0 5.7 5a5.2 5.2 0 0 0-1.4 3.8c0 5.2 3.2 6.4 6.2 6.7a3.4 3.4 0 0 0-1 2.6V22"/></svg>
+        GitHub
+      </a>
+      <a class="btn" href="https://www.linkedin.com/in/abdul-r-6a2a35399/" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5V17M8 7.2v.1M12.2 17v-3.6a2 2 0 0 1 4 0V17"/></svg>
+        LinkedIn
+      </a>
+    </div>
+
+    <dl class="hero-stats reveal">
+      <div><dt>Live product</dt><dd>mycarrel.org</dd></div>
+      <div><dt>Built solo</dt><dd>front to back</dd></div>
+      <div><dt>Discipline</dt><dd>BSc Computer Science</dd></div>
+    </dl>
+  </section>
+
+  <!-- ============================================================
+       WORK — cards render from the PROJECTS array in script.js
+       ============================================================ -->
+  <section class="section" id="work">
+    <div class="section-head reveal">
+      <span class="section-num">01</span>
+      <h2>Selected work</h2>
+      <p>Products I designed, built and shipped end to end.</p>
+    </div>
+
+    <div class="projects" id="projects"></div>
+  </section>
+
+  <!-- ============================================================
+       ABOUT
+       ============================================================ -->
+  <section class="section" id="about">
+    <div class="section-head reveal">
+      <span class="section-num">02</span>
+      <h2>About</h2>
+    </div>
+
+    <div class="about reveal">
+      <div class="about-body">
+        <p>
+          I'm a Computer Science undergraduate in Sri Lanka. I taught myself
+          to ship by shipping — picking problems I actually have, then
+          building the whole thing rather than the fun third of it.
+        </p>
+        <p>
+          That means I've spent as much time on row-level security policies,
+          DNS records and certificate issuance as on interfaces. I've
+          traced a cross-account data leak by querying production and
+          finding a one-second write burst. I've rewritten a timer that was
+          quietly crediting people for hours they slept through. I've
+          migrated a live site between hosts without losing a user.
+        </p>
+        <p>
+          The work I'm proudest of is the kind nobody notices: a loop with
+          no seam, a note that survives a closed laptop, an account that
+          cannot see another account's data because the database itself
+          refuses.
+        </p>
+      </div>
+
+      <aside class="about-side">
+        <h3>Right now</h3>
+        <ul class="facts">
+          <li><span>Building</span> Carrel, and the people who use it</li>
+          <li><span>Learning</span> payments, and what retention actually takes</li>
+          <li><span>Open to</span> internships and junior engineering roles</li>
+          <li><span>Based in</span> Colombo, Sri Lanka — remote friendly</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       STACK
+       ============================================================ -->
+  <section class="section" id="stack">
+    <div class="section-head reveal">
+      <span class="section-num">03</span>
+      <h2>Stack</h2>
+      <p>What I reach for, and what I've actually run in production.</p>
+    </div>
+
+    <div class="stack" id="stack-grid"></div>
+  </section>
+
+  <!-- ============================================================
+       CONTACT
+       ============================================================ -->
+  <section class="section contact" id="contact">
+    <div class="contact-inner reveal">
+      <span class="section-num">04</span>
+      <h2>Let's build something</h2>
+      <p>
+        Open to internships, junior roles and interesting problems.
+        The fastest way to reach me is email — I answer everything.
+      </p>
+
+      <a class="mailto" href="mailto:mycarrelapp@gmail.com">
+        mycarrelapp@gmail.com
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg>
+      </a>
+
+      <div class="contact-links">
+        <a href="https://github.com/abdulrahmaanfawzer-cmd" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/abdul-r-6a2a35399/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://mycarrel.org" target="_blank" rel="noopener noreferrer">Carrel</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <span>&copy; <span id="year">2026</span> Abdul Rahmaan Fawzer</span>
+  <span class="foot-dot">&middot;</span>
+  <span>Built by hand. No framework, no build step.</span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
